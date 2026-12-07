@@ -1,6 +1,3 @@
-gh issue create --title "create yaml test script" --label enhancement --assignee @me --body "enhancement"
-mkdir -p .github/workflows
-cat > .github/workflows/basictests.yml << 'EOF'
 name: Test Bash Script
 
 on:
